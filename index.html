@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanterna – The Dark Labyrinth · RodAI Games</title>
+<meta name="description" content="Lanterna – The Dark Labyrinth: a 3D maze game in the dark. Light your lantern, wake the Shadows, find the way out. Free on Google Play.">
+<meta property="og:title" content="Lanterna – The Dark Labyrinth">
+<meta property="og:description" content="A 3D maze in the dark. Your lantern is all you've got. Free on Google Play.">
+<meta property="og:image" content="https://rodaown.github.io/img/feature.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/icon.svg">
+<style>
+  :root { --bg: #06070a; --panel: #12141a; --line: #262a33; --ink: #ede6d6; --dim: #a39c8c; --flame: #ffb547; --deep: #e07a1f; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  a { color: var(--flame); }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+  header { text-align: center; padding: 56px 0 24px; background: radial-gradient(circle at 50% 30%, rgba(224,122,31,.22), transparent 60%); }
+  header img.icon { width: 84px; height: 84px; }
+  h1 { font-size: clamp(36px, 7vw, 64px); line-height: 1.05; margin: 12px 0 6px; color: var(--flame); text-shadow: 0 0 30px rgba(255,150,40,.35); letter-spacing: .01em; }
+  .sub { color: var(--dim); font-size: 19px; margin: 0 0 22px; }
+  .badge { display: inline-block; border: 2px solid var(--flame); color: var(--flame); border-radius: 8px; padding: 2px 10px; font-weight: 800; font-size: 14px; letter-spacing: .08em; }
+  .cta { display: inline-block; margin-top: 26px; background: var(--flame); color: #14100a; text-decoration: none; font-weight: 800; padding: 14px 26px; border-radius: 12px; font-size: 18px; }
+  .cta:hover { background: #ffc66e; }
+  .feature { width: 100%; border-radius: 14px; margin: 34px 0 10px; border: 1px solid var(--line); }
+  section { padding: 30px 0; }
+  h2 { font-size: 26px; margin: 0 0 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+  .card b { color: var(--flame); display: block; margin-bottom: 4px; }
+  .shots { display: flex; gap: 14px; overflow-x: auto; padding-bottom: 8px; scroll-snap-type: x mandatory; }
+  .shots img { height: 420px; border-radius: 14px; border: 1px solid var(--line); scroll-snap-align: start; flex: none; }
+  .video { position: relative; aspect-ratio: 16/9; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: #000; }
+  .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  ul.links { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  footer { color: var(--dim); font-size: 14px; text-align: center; padding: 40px 0 50px; border-top: 1px solid var(--line); margin-top: 20px; }
+  @media (max-width: 600px) { .shots img { height: 340px; } }
+</style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <img class="icon" src="img/icon.svg" alt="">
+      <h1>Lanterna</h1>
+      <p class="sub">The Dark Labyrinth</p>
+      <span class="badge">NOW IN 3D</span><br>
+      <a class="cta" href="https://play.google.com/store/apps/details?id=it.rodai.lanterna&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dreferral%26utm_campaign%3Dsite">▶ Free on Google Play</a>
+      <img class="feature" src="img/feature.jpg" alt="Scintilla with her lantern in the dark labyrinth">
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <h2>Your lantern is all you've got</h2>
+      <p>Borgo Cinerea has never known darkness… until the night the lights began to go out. Scintilla, a young lamplighter's apprentice, goes down the Old Well with her master's lantern to bring the light back.</p>
+      <p>Every maze is wrapped in darkness: you only see what your lantern lights up. But light wakes the Shadows. Run, hide in the dark, or set them free with a flash.</p>
+    </section>
+
+    <section class="grid">
+      <div class="card"><b>🏮 Light and dark</b>Turn your lantern off to hide — but only for a few steps.</div>
+      <div class="card"><b>👁 The Shadows</b>They sleep until the light touches them. Then they chase you.</div>
+      <div class="card"><b>⚔ Crypts and Guardians</b>Gates close, waves of Shadows rise from the tombs, then the Guardian.</div>
+      <div class="card"><b>🦉 Rare companions</b>A moth, a cat, an owl, a salamander — and cosmetics to collect.</div>
+    </section>
+
+    <section>
+      <h2>Trailer</h2>
+      <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/EBwVif6BmNE" title="Lanterna – The Dark Labyrinth · 3D trailer" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+      <p style="font-size:14px;color:var(--dim);margin:8px 0 0">Can't see the video? <a href="https://www.youtube.com/watch?v=EBwVif6BmNE">Watch the trailer on YouTube</a>.</p>
+    </section>
+
+    <section>
+      <h2>Screenshots</h2>
+      <div class="shots">
+        <img src="img/shot1.jpg" alt="Screenshot 1" loading="lazy"><img src="img/shot2.jpg" alt="Screenshot 2" loading="lazy"><img src="img/shot3.jpg" alt="Screenshot 3" loading="lazy"><img src="img/shot4.jpg" alt="Screenshot 4" loading="lazy"><img src="img/shot5.jpg" alt="Screenshot 5" loading="lazy"><img src="img/shot6.jpg" alt="Screenshot 6" loading="lazy">
+      </div>
+    </section>
+
+    <section>
+      <h2>More</h2>
+      <ul class="links">
+        <li>🧩 <a href="https://rodaown.github.io/lanterna-community/">Maze editor</a> — build your own labyrinths</li>
+        <li>🔒 <a href="https://rodaown.github.io/lanterna-privacypolicy/privacy.html">Privacy policy</a></li>
+        <li>✉️ Support: <a href="mailto:rodaown@gmail.com">rodaown@gmail.com</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>© 2026 RodAI Games · Lanterna – The Dark Labyrinth · Languages: English, Italiano, Français, Español, Deutsch</footer>
+</body>
+</html>
